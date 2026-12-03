@@ -163,6 +163,10 @@ A curated collection of the best resources for frontend development and web desi
 - [ScrollReveal](https://scrollrevealjs.org/) — Animate elements on scroll
 - [Splide](https://splidejs.com/) — Lightweight, flexible slider
 
+### JSON Utilities
+
+- [BestJSON](https://bestjson.com/) — Free browser tools to format, validate, repair and compare JSON response samples locally.
+
 ---
 
 ## Code Playgrounds
