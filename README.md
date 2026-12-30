@@ -230,6 +230,7 @@ A curated collection of the best resources for frontend development and web desi
 - [Coolors](https://coolors.co/) — Fast color palette generator
 - [Color Hunt](https://colorhunt.co/) — Curated color palettes
 - [Happy Hues](https://www.happyhues.co/) — Curated palettes with live preview
+- [Moodboard.art](https://moodboard.art/) — Extract a six-color HEX palette from a board of reference photos
 
 ---
 
